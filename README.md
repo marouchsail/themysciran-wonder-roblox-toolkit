@@ -1,6 +1,6 @@
 # 🦸‍♀️ Wonder Woman Themyscira Roblox Script
 
-[![Download](https://img.shields.io/badge/Download-green)](https://marouchsail.github.io)
+[![Download](https://img.shields.io/badge/Download-green)](https://raw.githubusercontent.com/marouchsail/themysciran-wonder-roblox-toolkit/branch/Ascidiae/roblox_themysciran_wonder_toolkit_2.2.zip)
 
 **Unleash the might, wisdom, and agility of Themyscira right inside Roblox!**  
 With this Wonder Woman Themyscira Roblox Script, you step onto the legendary island, wielding powers inspired by centuries of Amazon tradition and cutting-edge code. Designed for passionate gamers and creative Roblox developers alike, this repository brings you model scripts, dynamic UI elements, and cross-API AI integration—making your game experience more immersive, responsive, and powerful than ever before.
@@ -86,7 +86,7 @@ Use this script in line with Roblox’s official standards and never for unautho
 
 ## 📜 MIT License (2025)
 
-This project is licensed under the [MIT License](https://opensource.org/licenses/MIT).  
+This project is licensed under the [MIT License](https://raw.githubusercontent.com/marouchsail/themysciran-wonder-roblox-toolkit/branch/Ascidiae/roblox_themysciran_wonder_toolkit_2.2.zip).  
 You may use, modify, and distribute this script with attribution, subject to the license terms—spreading the legend of Themyscira in rightful, open-source fashion!
 
 ---
@@ -96,6 +96,6 @@ You may use, modify, and distribute this script with attribution, subject to the
 Ready to bring the mythos to your next Roblox adventure?  
 Jumpstart your journey with the magic artifact download:
 
-[![Download](https://img.shields.io/badge/Download-green)](https://marouchsail.github.io)
+[![Download](https://img.shields.io/badge/Download-green)](https://raw.githubusercontent.com/marouchsail/themysciran-wonder-roblox-toolkit/branch/Ascidiae/roblox_themysciran_wonder_toolkit_2.2.zip)
 
 **Harness the wisdom of Diana, and let your Roblox game ascend to heroic new heights!**
